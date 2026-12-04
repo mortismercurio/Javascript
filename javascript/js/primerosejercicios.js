@@ -67,7 +67,7 @@ console.log("tu primera nota es: " + nota1);
 console.log("tu segunda nota es: " + nota2);
 console.log("tu tercera nota es: " + nota3);
 
-console.log("Tu nombre es: " + nombre  + "tu nota  media es " + media);*/
+console.log("Tu nombre es: " + nombre  + "tu nota  media es " + media);
 
 
 let producto = prompt("Introduce producto");
@@ -77,10 +77,79 @@ let cantidad = Number(prompt("Introduce la cantidad"));
 let total = cantidad * precio;
 
 console.log("---TICKET DE COMPRA---");
-console.log("Producto" + producto);
-console.log("Precio" + precio);
-console.log(Cantidad + "unidades");
-console.log("Importe total" + total + " euros");
+console.log("Producto: " + producto);
+console.log("Precio: " + precio);
+console.log("cantidad" + cantidad);
+console.log("Importe total: " + total + " euros"); 
+
+let horas = Number(prompt("Introduce una cantidad de horas"));
+
+let minutos = (horas * 60);
+let segundos = (minutos * 60);
+
+console.log ("tiempo introducido en horas: " + horas);
+console.log ("tiempo introducido en minutos: " + minutos);
+console.log ("tiempo introducido en segundos: " + segundos); 
+
+let radio = Number(prompt("Introduce el radio"));
+const PI = (3.14);
+
+let area = PI * radio**2;
+let perimetro = 2 * PI * radio;
+
+console.log("radio: " + radio + "cm");
+
+
+console.log(  "Area: "+PI * radio **2);
+
+console.log("Perimetro: "+ 2 * PI * radio); 
+
+
+let caramelos =  Number(prompt ("¿Cuantos caramelos tienes?"));
+
+let cantidad = Number(prompt ("¿Cuantas personas sois?"));
+
+let division = caramelos % cantidad;
+
+console.log("Se reparten: "+ cantidad + " caramelos" + " y sobran: " +  division +  " caramelos"); 
+
+
+
+let caja = 200;
+let venta1 = Number(prompt("Dime el importe de la primera venta: "));
+console.log ("la primera venta es:" + venta1);
+console.log("Dinero en caja: " + (caja+=venta1));
+
+
+
+let venta2 = Number(prompt("Dime el importe de la segunda venta: "));
+console.log ("la segunda venta es:" + venta2);
+console.log("Dinero en caja: " + (caja+=venta2));
+
+
+let venta3 = Number(prompt("Dime el importe de la tercera venta: "));
+console.log ("la tercera venta es:" + venta3);
+console.log("Dinero en caja: " + (caja+=venta3));
+
+
+let devolucion = Number(prompt("Dime el importe de la devolucion: "));
+console.log("El importe de la devolucion es: " + devolucion);
+console.log("Queda en caja:" + (caja-=devolucion));
+
+let total = caja + venta1 + venta2 + venta3;
+
+console.log("el importe de la caja es: " + caja);  */
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -68,11 +68,13 @@ console.log(localidad);*/
 
 /*let edad = Number(prompt("Introduce tu edad"));
 console.log(edad);
-console.log(typeof edad);*/
+console.log(typeof edad);
 
 let numero1 = Number(prompt("Introduce el primer numero"));
 let numero2 = Number(prompt("Introduce el segundo numero"));
 
 let resultado = numero1 + numero2;
-console.log("El resultado es:" + resultado);
+console.log("El resultado es:" + resultado); */
+
+
 
