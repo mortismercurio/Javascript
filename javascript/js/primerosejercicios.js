@@ -138,7 +138,9 @@ console.log("Queda en caja:" + (caja-=devolucion));
 
 let total = caja + venta1 + venta2 + venta3;
 
-console.log("el importe de la caja es: " + caja);  */
+console.log("el importe de la caja es: " + caja); */
+
+
 
 
 

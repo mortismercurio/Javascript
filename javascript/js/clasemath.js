@@ -86,7 +86,7 @@ let ciudad2 =  Number(prompt("dime la otra temperatura de la otra ciudad: "));
 console.log("Ejemplo de resultado: ");
 console.log("La temperatura de Córdoba es: " + ciudad1);
 console.log("La temperatura de Granada es: " + ciudad2);
-console.log("La diferencia es: "+ Math.abs(ciudad1-ciudad2));  */
+console.log("La diferencia es: "+ Math.abs(ciudad1-ciudad2)); 
 
 let numero1 = Math.floor(Math.random()*6)+1;
 let numero2 = Math.floor(Math.random()*6)+1;
@@ -97,10 +97,71 @@ console.log("Primer dado: "+ numero1);
 console.log("Segundo dado" + numero2);
 console.log("Tercer dado" + numero3);
 
+EJERCICIO 5:
+
 
 console.log("Puntuacion total: " +(numero1+numero2+numero3));
 console.log("Valor maximo: " + Math.max(numero1,numero2,numero3));
-console.log("Valor minimo:" + Math.min(numero1,numero2,numero3));
+console.log("Valor minimo:" + Math.min(numero1,numero2,numero3));  
+
+let numero1 = Number(prompt("Dime un numero entero mas alto"));
+let numero2 = Number(prompt("Dime un numero entero mas bajo"));
+
+
+
+let numero = Math.floor(Math.random() * (numero2 - numero1 + 1)) + numero1; 
+
+EJERCICIO 6:
+
+console.log("Ejemplo de resultado: ");
+console.log("Valor maximo" + numero1);
+console.log("Valor minimo" + numero2);
+console.log("Primer numero" + numero);
+console.log("Segundo numero" + numero2);
+console.log("Tercer numero" + numero3); 
+
+let personas = Number(prompt("Dime el numero de personas"));
+let plazas = 50;
+let buses = Math.ceil (personas / plazas);
+
+let plazatotal = (buses * plazas);
+let  plazaslibres = (plazatotal - personas);
+
+
+console.log("Ejemplo de resultado: ");
+console.log("Personas: " + personas);
+console.log("Buses necesarios: " +buses);
+console.log("Plazas disponibles:" + plazatotal); 
+console.log("Plazas libres: "+ plazaslibres); 
+
+EJERCICIO 7:
+
+let segundos = Number(prompt("Dame los segundos enteros positivos"));
+let  minutos = Math.floor(segundos / 60);
+let segundosrestantes = segundos%60;
+let horas = Math.floor(minutos / 60);
+let minutosrestantes = minutos%60;
+
+
+
+console.log("Horas: " + horas);
+console.log("Minutos: " + minutosrestantes);
+console.log("Segundos: " + segundosrestantes); */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
