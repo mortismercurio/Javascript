@@ -77,15 +77,78 @@ let nombre  =  prompt("Dime tu nombre");
 let apellido1 = prompt("Dime tu primer apellido");
 
 console.log("Tu usuario es: " + nombre.trim().substring(0, 3).toLowerCase().slice() + apellido1.trim().substring(0, 3).toLowerCase());
-*/
+
 
 
 let frase = prompt("Busca una frase");
 let palabra = prompt("Busca una palabra");
 
 console.log(frase.includes(palabra));
-console.log(frase.startsWith(palabra));
-console.log(frase.endsWith(palabra));
+console.log(frase.indexOf(palabra));
+console.log(frase.lastIndexOf(palabra)); 
+
+let frase = prompt("Busca una frase");
+let palabra = prompt("Busca una palabra");
+
+console.log(frase.includes(palabra));
+console.log(frase.indexOf(palabra));
+
+
+let exito=frase.toLocaleLowerCase().includes(palabra.toLocaleLowerCase());
+
+let coincide=frase.indexOf(palabra);
+let ultima=frase.lastIndexOf(palabra);
+
+(coincide==ultima)? console.log("solo hay una aparicion de la palabra en la posicion" + coincide):console.log("la ultima posicion empieza en: " + ultima);
+
+(coincide===-1)?console.log("No hay coincidencias"):console.log("la primera coincidencia empieza en la posicion: " + coincide);
+(exito)? console.log("la palabra SI aparece"): console.log("la palabra NO aparece");
+
+let correo = prompt("dime el correo electronico: ").trim().toLocaleLowerCase();
+
+
+console.log("correo:"+correo);
+
+let quit_arroba = correo.indexOf("@");
+let last_dominio = correo.lastIndexOf(".");
+
+medio = correo.substring(quit_arroba+1,last_dominio);
+console.log("Usuario: "+correo.slice(0,quit_arroba));
+console.log("Dominio: "+correo.slice(0,quit_arroba+1));
+console.log("Tipo de correo: "+correo.slice(0,quit_arroba)); 
+
+EJERCICIO 8:
+
+let texto= prompt("dame un texto");
+let palabrasustituir= prompt("dame  palabra a cambiar");
+let nuevapalabra= prompt("dame la nueva palabra");
+console.log(texto.replaceAll(palabrasustituir,nuevapalabra)); */
+
+let nombre=prompt("dame el nombre");
+let apellido1=prompt("dame el primer apellido");
+let apellido2=prompt("dame el segundo apellido");
+
+let  formato1=nombre.charAt(0).toUpperCase() + nombre.substring(1).toLowerCase();
+console.log("nombre:" +formato1);
+
+
+let formato2=apellido1.charAt(0).toUpperCase() + apellido1.substring(1).toLowerCase();
+console.log("Primer apellido:" +formato2);
+
+let formato3=apellido2.charAt(0).toUpperCase() + apellido2.substring(1).toLowerCase();
+console.log("segundo apellido:" +formato3);
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

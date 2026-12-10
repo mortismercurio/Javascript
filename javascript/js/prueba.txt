@@ -1,0 +1,45 @@
+/*---------------------------------------------------------------
+Nombre: Alejandro Rojas
+Fecha: 10/12/2026
+Módulo: MF0951- Integración de componentes sofware en páginas web
+Unidad: UF1305- Programación con lenguajes de guión en páginas web
+------------------------------------------------------------------
+
+Analizamos un archivo:
+Solicita el nombre de un archivo, incluido su extensión.
+Obtén por separado el nombre y la extensión.
+Utiliza lastindexOf() para localizar el último punto, 
+ya que el nombre del archivo podría contener varios.
+
+Ejemplo
+Archivo: vacaciones.2026.jpg
+Nombre: vacaciones.2026
+Extension jpg
+Es una imagen JPG TRUE
+ES UNA IMAGEN PNG FALSE
+ES UNA IMAGEN SVG FALSE
+ES UNA IMAGEN WEB FALSE
+
+
+--------------------------------------------*/
+
+let archivo= prompt("dime el nombre de un archivo: ").trim().toLocaleLowerCase();
+console.log("archivo: "+archivo);
+let lastdominio = archivo.lastIndexOf(".");
+console.log("Nombre:  "+archivo.slice(0,lastdominio));
+console.log("Extension: "+archivo.slice(lastdominio + 1));
+
+let extension= archivo.slice(lastdominio + 1).toUpperCase();
+console.log ("es una imagen JPG: " +(extension=="JPG"));
+console.log("es una imagen PNG: "+(extension=="PNG"));
+console.log("es una imagen SVG: " +(extension=="SVG"));
+console.log("es una imagen WEB: " +(extension=="WEB"));
+
+
+
+
+
+medio = archivo.substring(extension+1,lastdominio);
+
+
+console.log(archivo.includes());
