@@ -1,0 +1,53 @@
+/*---------------------------------------------------------------
+Nombre: Alejandro Rojas
+Fecha: 10/12/2026
+Módulo: MF0951- Integración de componentes sofware en páginas web
+Unidad: UF1305- Programación con lenguajes de guión en páginas web
+------------------------------------------------------------------
+Solicita el nombre de una persona y el numero de pasos que ha realizado durante 5 dias. Calcula el total de
+ pasos, la media diaria, el mayor y el menor numero de pasos realizados en un dia y la diferencia entre ambos.
+ Suponiendo que cada paso equivale a 0.75 metros, calcula la distancia total recorrida en kilometros.
+ --------------------------------------------*/
+
+
+let persona = prompt("dime el nombre de una persona:");
+let pasosL = Number(prompt("dime el numero de pasos del lunes"));
+let pasosM = Number(prompt("dime el numero de pasos del martes"));
+let pasosX = Number(prompt("dime el numero de pasos del miercoles"));
+let pasosJ = Number(prompt("dime el numero de pasos del jueves"));
+let pasosV = Number(prompt("dime el numero de pasos del viernes"));
+let pasostotales = pasosL + pasosM + pasosX + pasosJ + pasosV;
+let media = (pasosL + pasosM + pasosX + pasosJ + pasosV) / 5;
+let maximo = Math.max(pasosL, pasosM, pasosX, pasosJ, pasosV);
+let minimo = Math.min(pasosL, pasosM, pasosX, pasosJ, pasosV);
+let diferencia = (maximo - minimo);
+let distrecorrida = pasostotales * 0.75 / 1000;
+
+
+console.log("---------ACTIVIDAD FISICA---------");
+console.log("Participante: " + persona);
+console.log("Lunes: " + pasosL);
+console.log("Martes: " + pasosM);
+console.log("Miercoles: " + pasosX);
+console.log("Jueves: " + pasosJ);
+console.log("Viernes: " + pasosV);
+
+console.log("pasos totales: " + pasostotales);
+console.log("media: " + media);
+console.log("maximo es: " + Math.max(pasosL, pasosM, pasosX, pasosJ, pasosV));
+console.log("minino: " + Math.min(pasosL, pasosM, pasosX, pasosJ, pasosV));
+console.log("diferencia: " + diferencia);
+console.log("distancia recorrida: " + distrecorrida);
+
+
+
+
+
+
+
+
+
+
+
+
+

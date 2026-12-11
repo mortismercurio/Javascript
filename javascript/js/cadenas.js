@@ -122,7 +122,7 @@ EJERCICIO 8:
 let texto= prompt("dame un texto");
 let palabrasustituir= prompt("dame  palabra a cambiar");
 let nuevapalabra= prompt("dame la nueva palabra");
-console.log(texto.replaceAll(palabrasustituir,nuevapalabra)); */
+console.log(texto.replaceAll(palabrasustituir,nuevapalabra)); 
 
 let nombre=prompt("dame el nombre");
 let apellido1=prompt("dame el primer apellido");
@@ -136,7 +136,103 @@ let formato2=apellido1.charAt(0).toUpperCase() + apellido1.substring(1).toLowerC
 console.log("Primer apellido:" +formato2);
 
 let formato3=apellido2.charAt(0).toUpperCase() + apellido2.substring(1).toLowerCase();
-console.log("segundo apellido:" +formato3);
+
+console.log("segundo apellido:" +formato3); 
+
+EJERCICIO 10:
+
+let numerotarjeta= (prompt("Dime un numero de tarjeta de 16 digitos: "));
+let numerosecreto="*".repeat(12)+numerotarjeta.slice(12);
+console.log("Numero de tarjeta: " + numerosecreto.slice(12));
+
+EJERCICIO 11:
+
+let producto= prompt("dime un producto");
+let categoria= prompt("dime la categoria");
+
+console.log("categoria: " +categoria.substring(0, 3).toUpperCase());
+console.log("producto: " +producto.substring(0, 3).toUpperCase());
+
+
+
+
+
+let n1=Math.floor(Math.random()*10);
+let n2=Math.floor(Math.random()*10);
+let n3=Math.floor(Math.random()*10);
+let n4=Math.floor(Math.random()*10);
+let n5=Math.floor(Math.random()*(9999-1000+1))+1000;
+
+
+
+
+
+console.log(categoria+"-"+producto+"-"+n1+n2+n3+n4);  
+
+
+EJERCICIO 1:
+
+let nombre=prompt("Nombre de la persona destinataria").trim();
+let tipoflor=prompt("tipo de flor:").trim();
+let precioflor=Number(prompt("¿Que precio tiene cada flor?: "));
+let numeroflor=Number(prompt("¿Cuantas flores quiere?"));
+const ENVOLTORIO=2.5;
+let preciofinal=(numeroflor*precioflor+ENVOLTORIO);
+
+
+console.log(`
+=====================================
+               PEDIDO FLORES
+=====================================
+
+Para: ${nombre.toUpperCase()}
+Tipo de flor: ${tipoflor.charAt(0).toUpperCase()+tipoflor.substring(1).toLowerCase()}
+Numero de flores: ${numeroflor}
+precio por flor: ${precioflor} €
+Envoltorio: ${ENVOLTORIO} €
+
+=====================================
+
+Total del pedido: ${(numeroflor*precioflor+ENVOLTORIO).toFixed(2)}€
+
+=====================================
+
+`) 
+
+
+
+let nombre=prompt("Nombre de la persona");
+let titulo=prompt("dime el titulo del libro");
+let autor=prompt("dime el autor del libro");
+let numeropaginas=prompt("dime el numero de paginas");
+let c1=Math.floor(Math.random()*10);
+let c2=Math.floor(Math.random()*10);
+let c3=Math.floor(Math.random()*10);
+
+
+console.log (`Tu codigo de prestamo es: ${ (nombre.trim().substring(0, 3).toUpperCase() )} - ${(titulo.trim().substring(0, 3).toUpperCase())}`);
+
+
+
+let respuesta= confirm("¿Desea continuar?");
+
+console.log(respuesta);
+console.log(typeof respuesta);*/
+
+
+let nombre= prompt("Introduce tu nombre");
+let suscripcion= confirm("Deseas recibir info");
+console.log(typeof suscripcion);
+
+
+
+
+
+
+
+
+
+
 
 
 
