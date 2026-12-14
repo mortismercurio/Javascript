@@ -220,9 +220,6 @@ console.log(respuesta);
 console.log(typeof respuesta);*/
 
 
-let nombre= prompt("Introduce tu nombre");
-let suscripcion= confirm("Deseas recibir info");
-console.log(typeof suscripcion);
 
 
 
