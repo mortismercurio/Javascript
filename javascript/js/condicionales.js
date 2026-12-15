@@ -248,31 +248,253 @@ else if(edad<64) {
 else {
 
     alert ("anciano");
-} */ 
+} 
 
 
 
 let usuario= prompt("Elige piedra, papel o tijera").trim().toLowerCase();
+
+if (usuario=== "piedra" || usuario==="papel"|| usuario ==="tijera") {
+
+
 let numero= Math.floor(Math.random()*3)+1;
 let eleccionPC;
 
 if(numero==1) {
     eleccionPC="piedra";
+} else if(numero==2){
+    eleccionPC="papel";
+}else{
+    eleccionPC="tijera"; }
+
+
+console.log("Elegiste: " +usuario);
+console.log("El PC elegió: " + eleccionPC);
+
+if (usuario==eleccionPC){
+
+    console.log("Es un empate");
+} else if ( (usuario == "piedra" && eleccionPC == "tijera") ||
+    (usuario == "papel" &&eleccionPC == "piedra") ||
+    (usuario == "tijera" &&eleccionPC == "papel")) {
+        console.log ("GANASTE!")
+    } else{
+
+        console.log("PERDISTE PENDEJO XDDD")
+    }
+
+} else{
+
+    console.log("No has introducido una opción valida") 
+
+}
+ 
+EJEMEPLO
+
+
+let confirmado= confirm("¿Deseas continuar?");
+
+if(!confirmado){
+    alert("Operación cancelada");
+} else{
+    alert ("Operacion aceptada");
 }
 
 
 
+let opcion = "papel";
+
+switch (opcion) {
+    case "piedra":
+        console.log("opcion piedra");
+        break;
+        case "papel":
+            console.log("opcion papel");
+            break;
+            case "tijera":
+                console.log("opcion tijera");
+                break;
+                default:
+                console.log ("Elemento no valido");
+
+
+EJERCICIO 1:
+
+
+let mes = Number(prompt("¿dime un numero del mes?"));
+
+switch (mes) {
+    case 12:
+    case 1:
+    case 2:
+        alert("Es invierno");
+        break;
+    case 3:
+    case 4:
+    case 5:
+        alert("Es primavera");
+        break;
+    case 6:
+    case 7:
+    case 8:
+        alert("Es verano");
+        break;
+
+    case 9:
+    case 10:
+    case 11:
+        
+        alert("Es otoño");
+        break;
+
+
+
+}
+ 
+
+EJERCICIO 2:
+
+let menurestaurante = Number(prompt(`¿Que desea?
+
+    1 Hamburguesa (8,50 €)
+    2 Pizza (10,00 €)
+    3 Ensalada (6,50 €)
+    4 Pasta (9,00 €)
+    
+    
+    `));
+
+let nombre;
+let precio;
+let exito;
+
+switch (menurestaurante) {
+
+
+    case 1:
+        nombre = "Hamburguesa";
+        precio = 8.5;
+        exito = true;
+        break;
+    case 2:
+        nombre = "Pizza";
+        precio = 10.00;
+        exito = true
+        break;
+
+    case 3:
+        nombre = "Ensalada";
+        precio = 6.50;
+        exito = true;
+        break;
+
+    case 4:
+        nombre = "Pasta";
+        precio = 9.00;
+        break;
+    default:
+        exito = false;
+        alert("No ha introducido el plato correcto");
+
+}
+
+if (exito) {
+
+    let cantidad = Number(prompt("¿Cuantas unidades quiere?"));
+    let bebida = confirm("¿Quiere bebida?");
+
+
+    let preciomenu = precio * cantidad;
+    let preciototal;
+
+    if (bebida) {
+
+        let preciobebida = cantidad * 2;
+
+        preciototal = preciomenu + preciobebida;
+    }
+
+    alert(`
+        ====================RESTAURANTE====================
+        Plato: ${nombre}
+        Cantidad: ${cantidad}
+        Precio por plato: ${precio}
+        Subtotal: ${preciomenu}
+        ----------------------
+        Precio Total: ${preciototal}
+        `)
+}
+
+
+let nombre= prompt("¿Cual es tu nombre?");
+let personaje= prompt(`¿Que personaje deseas:
+    
+    Guerrero
+    Mago
+    Arquero
+    `).trim();
+
+    let vidajuador=0;
+    let fuerzajugador=0;
+    let vidaenemigo=100;
+    let fuerzaenemigo=Math.floor(Math.random()*(40-20+1)+20);
+
+    switch(personaje.toLowerCase()){
+
+        case"guerrero":
+        vidajuador=100;
+        fuerzajugador=30;
+        
+        break;
+        case"mago":
+        vidajuador=80;
+        fuerzajugador=40;
+        break;
+
+        case"arquero":
+        vidajuador=90;
+        fuerzajugador=35;
+        break;
+        default:
+
+        console.log("No ha introducido una opcion correcta");
 
 
 
 
+        
+    }
+
+console.log("primera ronda");
+
+vidaenemigo-=fuerzajugador;
+console.log("la vida del enemigo quedo en: "+vidaenemigo);
+vidajuador-=fuerzaenemigo;
+console.log("la vida del jugador quedo en:" +vidajuador);
+
+if(vidaenemigo==vidajuador){
+
+    console.log("Ha habido un empate");
+} else if(vidaenemigo>vidajuador){
+
+    console.log("gano el enemigo");
+}else{
+    console.log(nombre + "GANASTE");
+}
 
 
+console.log (`
 
-
-
-
-
+    ========ESTADISTICA========
+    JUGADOR:
+    Vida: ${vidajuador};
+    Fuerza ${fuerzajugador};
+    ---------------------
+    ENEMIGO:
+    Vida: ${vidaenemigo};
+    Fuerza: ${fuerzaenemigo};
+    
+    `) */
 
 
 
