@@ -207,4 +207,158 @@ else{
 
 } while(lanzamiento!=1);
 
+
+
+let nombre;
+
+let precio;
+let contador = 0;
+let acumulador = 0;
+let continuar;
+
+do {
+    nombre = prompt("Indique el nombre del producto");
+    precio = Number(prompt("Indique el precio del producto"));
+    contador++;
+    acumulador = acumulador + precio;
+    continuar = confirm("¿Desea añadir otro?");
+
+    document.getElementById("compra").innerHTML+=`<p>${nombre}: ${precio.toFixed(2)}</p>`
+
+ } while (continuar);
+
+
+  document.getElementById("compra").innerHTML+=`<p>======================================</p>
+  <p> Total de productos: ${contador}</p>
+  <p> Total de producto: ${acumulador} €</p>`
+
+
+
+
+
+let contador = 5;
+let secreto = Math.floor(Math.random() * 20) + 1;
+let numero;
+do {
+    numero = prompt("Introduce un numero secreto del 1 al 20");
+    console.log(numero);
+    if (numero != null) {
+        contador--;
+        if (numero > secreto) {
+            alert(`El numero es demasiado bajo. Te quedan ${contador} intentos`);
+
+        } else if (numero < secreto) {
+            alert(`El numero es demasiado alto. Te quedan ${contador} intentos`);
+        } else {
+            alert("Lo adivinaste");
+        }
+    }
+
+    } while (numero !== null && contador > 0 && numero != secreto);
+
+
+
+
+let opcion;
+let saldoinicial = 500;
+let cantidad;
+let ingresos = 0;
+let retiradas = 0;
+let totalingresos = 0;
+let totalretiradas = 0;
+
+do {
+
+    opcion = Number(prompt(`===== CAJERO =====
+                           1. Consultar saldo
+                           2. Ingresar dinero
+                           3. Retirar dinero
+                           0. Salir
+                           
+                           
+                           Selecione una opcion
+        
+        
+        
+                                                `));
+
+    switch (opcion) {
+        case 1:
+            alert("Has seleccionado Consultar saldo:" + saldoinicial);
+            break;
+        case 2:
+            cantidad = Number(prompt("¿Cuanto dinero quiere ingresar?"));
+            if (cantidad > 0) {
+
+                saldoinicial += cantidad;
+                ingresos++;
+                totalingresos += cantidad;
+
+                alert("Actualmente tienes: " + saldoinicial + "€");
+            } else {
+                alert("Has ingresado una cantidad erronea");
+            }
+
+            break;
+        case 3:
+            cantidad = Number(prompt("¿Cuanto dinero quiere retirar?"));
+
+            saldoinicial -= cantidad;
+            retiradas++;
+            totalretiradas += cantidad;
+            if (cantidad > 0 && saldoinicial > cantidad) {
+                saldoinicial -= cantidad;
+                alert("Actualmente tienes: " + saldoinicial + "€");
+            } else {
+                alert("No tienes saldo suficiente");
+            }
+
+
+
+
+            break;
+        case 0:
+            alert("Hasta pronto");
+            break;
+        default:
+            alert("Opción incorrecta");
+    }
+} while (opcion !== 0);
+
+console.log(`====== RESUMEN DE OPERACIONES ======
+    Saldo inicial: 500.00 €
+
+    Numero de ingresos: ${ingresos}
+
+    Total ingresado: ${totalingresos}
+
+    Numero de retiradas: ${retiradas}
+
+    Total retirado: ${totalretiradas}
+
+    Saldo final: ${saldoinicial}`
+
+)
+
+
+for(let i =1; i<=10; i++){
+    console.log(i);
+}
+
+
+
+
+let palabra ="javascript";
+
+for(let i=0; i < palabra.length; i++){
+    console.log(`Posicion ${i}: ${palabra.charAt(i)}`);
+}
+
 */
+
+
+
+for(let i=3; i<=100; i+=3){
+
+    console.log(i);
+}
