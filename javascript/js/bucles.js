@@ -354,11 +354,49 @@ for(let i=0; i < palabra.length; i++){
     console.log(`Posicion ${i}: ${palabra.charAt(i)}`);
 }
 
-*/
 
 
+EJERCICIO 1 DE BUCLES (FOR):
 
 for(let i=3; i<=100; i+=3){
 
-    console.log(i);
+    console.log(i); 
+
+
+    EJERCICIO 2: POTENCIAS 
+
+let numero = Number(prompt("Indica un numero entero positivo"));
+
+for (let i = 1; i <= numero; i++) {
+
+    console.log(`${i} | ${i**2} | ${i**3}`)
+    
 }
+EJERCICIO 3: FACTORIALES
+
+
+
+let numero = parseInt(prompt("Introduce un numero entero entre el 0 y el 10"));
+let factorial = 1;
+
+if (numero == 0) {
+    console.log(`${numero} != 1`);
+
+
+} if (numero >= 0 && numero < 11) {
+    for (let i = 1; i <= numero; i++) {
+
+        factorial *= i;
+        console.log(`${numero} != ${i}`);
+        alert(`El factorial de ${numero} = ${factorial}`);
+
+    }
+    console.log(`${numero} != ${factorial}`);
+} else {
+
+    console.log("No es el  numero correcto");
+}
+
+*/
+
+
